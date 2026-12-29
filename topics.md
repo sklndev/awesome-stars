@@ -77,6 +77,7 @@
 - [statistics](#statistics)
 - [svelte](#svelte)
 - [tailwindcss](#tailwindcss)
+- [telegram](#telegram)
 - [terminal](#terminal)
 - [typescript](#typescript)
 - [ui-design](#ui-design)
@@ -519,6 +520,10 @@
 ## tailwindcss 
 
 - [Evavic44/portfolio-ideas](https://github.com/Evavic44/portfolio-ideas) - A curation of awesome portfolio website ideas for developers and designers to draw inspiration from. Raise a pull request to add more. 💜
+
+## telegram 
+
+- [nonbili/meron](https://github.com/nonbili/meron) - Fast, secure email client with chat and kanban views.
 
 ## terminal 
 
