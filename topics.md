@@ -212,6 +212,7 @@
 - [JuanOrbegoso/Dotfiles-for-Windows-11](https://github.com/JuanOrbegoso/Dotfiles-for-Windows-11) - Dotfiles script to setup a development environment in Microsoft Windows 11.
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) - A fancy self-hosted monitoring tool
 - [Unpackerr/unpackerr](https://github.com/Unpackerr/unpackerr) - Extracts downloads for Radarr, Sonarr, Lidarr, Readarr, and/or a Watch folder - Deletes extracted files after import
+- [Reaparr/Reaparr](https://github.com/Reaparr/Reaparr) - Plex media downloader that brings content from any server to yours, with full Sonarr and Radarr integration.
 
 ## dotfiles 
 
@@ -225,7 +226,7 @@
 
 ## downloader 
 
-- [Reaparr/Reaparr](https://github.com/Reaparr/Reaparr) - Plex media downloader that brings content from any server to yours!
+- [Reaparr/Reaparr](https://github.com/Reaparr/Reaparr) - Plex media downloader that brings content from any server to yours, with full Sonarr and Radarr integration.
 
 ## electron 
 
@@ -417,6 +418,7 @@
 - [RiffSphere/Collectarr](https://github.com/RiffSphere/Collectarr) - 
 - [hrenard/cleanarr](https://github.com/hrenard/cleanarr) - A small utility tasked to automatically clean radarr and sonarr files over time
 - [npocmaka/batch.scripts](https://github.com/npocmaka/batch.scripts) - batch script utils and examples by npocmaka -
+- [themewagon/patrix](https://github.com/themewagon/patrix) - 
 - [johnkiddjr/PlexMatch-File-Generator](https://github.com/johnkiddjr/PlexMatch-File-Generator) - This application generates a .plexmatch file in the directory of all shows and movies added to your Plex Server. This is especially useful for migrating storage devices if you have some shows that nee
 - [joshbtn/excelFormulaUtilitiesJS](https://github.com/joshbtn/excelFormulaUtilitiesJS) - This library contains methods to beautify an excel formula.  This library also contains functions to convert an excel formula to JavaScript (ECMAScript) or C# and python.
 - [vinci1it2000/formulas](https://github.com/vinci1it2000/formulas) - Excel formulas interpreter in Python.
@@ -496,6 +498,7 @@
 - [manybothans/plex-requester-collections](https://github.com/manybothans/plex-requester-collections) - This app will tag your media in Plex, Radarr, and Sonarr with the username of the person who requested the media in Overseerr. To assist with library pruning, it can also connect to Tautulli and tag m
 - [gethomepage/homepage](https://github.com/gethomepage/homepage) - A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations.
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) - A fancy self-hosted monitoring tool
+- [Reaparr/Reaparr](https://github.com/Reaparr/Reaparr) - Plex media downloader that brings content from any server to yours, with full Sonarr and Radarr integration.
 
 ## server 
 
